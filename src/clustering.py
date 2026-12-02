@@ -225,10 +225,11 @@ def build_folium_map(stop_df: pd.DataFrame, df_full: pd.DataFrame) -> folium.Map
     logger.info("Building interactive Folium map...")
 
     # ── Base map centred on Bengaluru ──
+    # OpenStreetMap is free and requires no API key (unlike CartoDB basemaps)
     fmap = folium.Map(
         location=CITY_CENTER,
         zoom_start=12,
-        tiles="CartoDB positron"
+        tiles="OpenStreetMap"
     )
 
     # ── Heatmap layer ──
@@ -253,8 +254,8 @@ def build_folium_map(stop_df: pd.DataFrame, df_full: pd.DataFrame) -> folium.Map
 
         # Popup HTML
         popup_html = f"""
-        <div style='font-family:sans-serif; font-size:13px; min-width:200px'>
-            <b style='color:#333'>{stop['stop_name']}</b><br>
+        <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>
+            <b style='color:#111827'>{stop['stop_name']}</b><br>
             <hr style='margin:4px 0'>
             <b>Stop ID:</b> {stop['stop_id']}<br>
             <b>Avg Demand:</b> {stop['avg_demand']:.0f} passengers/hr<br>
@@ -274,8 +275,8 @@ def build_folium_map(stop_df: pd.DataFrame, df_full: pd.DataFrame) -> folium.Map
 
     # ── Legend ──
     legend_html = """
-    <div style='position:fixed; bottom:30px; left:30px; z-index:1000;
-                background:white; padding:12px 18px; border-radius:8px;
+    <div id='etp-map-legend' style='position:fixed; bottom:30px; left:30px; z-index:1000;
+                background:white; color:#1f2937; padding:12px 18px; border-radius:8px;
                 border:1px solid #ccc; font-family:sans-serif; font-size:13px;
                 box-shadow: 2px 2px 6px rgba(0,0,0,0.2)'>
         <b>🗺️ Eco-Transit Pulse — Map Legend</b><br><br>

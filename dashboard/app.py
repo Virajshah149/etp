@@ -58,9 +58,239 @@ st.set_page_config(
 )
 
 # ─────────────────────────────────────────────
-# CUSTOM CSS — clean, modern academic style
+# THEME HELPERS — Light & Dark Mode
 # ─────────────────────────────────────────────
-CUSTOM_CSS = ""
+NAV_ITEMS = [
+    ("🏠 Home", "Home"),
+    ("📂 Data Explorer", "Data Explorer"),
+    ("📊 Exploratory Analysis", "EDA"),
+    ("🔮 Demand Prediction", "Prediction"),
+    ("🗺️ Ghost Hotspots", "Hotspots"),
+    ("💡 Recommendations", "Recommendations"),
+]
+
+
+def is_dark_theme() -> bool:
+    return st.session_state.get("theme", "dark") == "dark"
+
+
+def get_theme_css(dark: bool) -> str:
+    """Return CSS variables and component styles for Light or Dark mode."""
+    if dark:
+        palette = {
+            "bg_main": "#0f172a",
+            "bg_sidebar": "#111827",
+            "bg_card": "#1e293b",
+            "bg_card_hover": "#273549",
+            "text_primary": "#f8fafc",
+            "text_muted": "#94a3b8",
+            "border": "#334155",
+            "accent": "#3b82f6",
+            "accent_hover": "#2563eb",
+            "rec_bg": "rgba(239, 68, 68, 0.14)",
+            "rec_border": "#ef4444",
+            "color_scheme": "dark",
+        }
+    else:
+        palette = {
+            "bg_main": "#f8fafc",
+            "bg_sidebar": "#ffffff",
+            "bg_card": "#ffffff",
+            "bg_card_hover": "#f1f5f9",
+            "text_primary": "#0f172a",
+            "text_muted": "#475569",
+            "border": "#cbd5e1",
+            "accent": "#2563eb",
+            "accent_hover": "#1d4ed8",
+            "rec_bg": "#fef2f2",
+            "rec_border": "#dc2626",
+            "color_scheme": "light",
+        }
+
+    return f"""
+    <style>
+    :root {{
+        color-scheme: {palette['color_scheme']};
+        --etp-bg-main: {palette['bg_main']};
+        --etp-bg-sidebar: {palette['bg_sidebar']};
+        --etp-bg-card: {palette['bg_card']};
+        --etp-bg-card-hover: {palette['bg_card_hover']};
+        --etp-text-primary: {palette['text_primary']};
+        --etp-text-muted: {palette['text_muted']};
+        --etp-border: {palette['border']};
+        --etp-accent: {palette['accent']};
+        --etp-accent-hover: {palette['accent_hover']};
+        --background-color: {palette['bg_main']};
+        --secondary-background-color: {palette['bg_card']};
+        --text-color: {palette['text_primary']};
+    }}
+
+    .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {{
+        background-color: var(--etp-bg-main) !important;
+        color: var(--etp-text-primary) !important;
+    }}
+
+    [data-testid="stHeader"] {{
+        background-color: transparent !important;
+    }}
+
+    [data-testid="stSidebar"], [data-testid="stSidebar"] > div:first-child {{
+        background-color: var(--etp-bg-sidebar) !important;
+        border-right: 1px solid var(--etp-border);
+    }}
+
+    .stMarkdown, .stMarkdown p, .stMarkdown li, .stMarkdown h1, .stMarkdown h2,
+    .stMarkdown h3, .stMarkdown h4, .stMarkdown h5, .stMarkdown h6,
+    [data-testid="stSidebar"] p, [data-testid="stSidebar"] h2,
+    [data-testid="stSelectbox"] label, [data-testid="stSlider"] label {{
+        color: var(--etp-text-primary) !important;
+    }}
+
+    [data-testid="stCaptionContainer"] p,
+    [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {{
+        color: var(--etp-text-muted) !important;
+    }}
+
+    blockquote {{
+        border-left: 4px solid var(--etp-accent) !important;
+        background-color: var(--etp-bg-card) !important;
+        padding: 12px 16px !important;
+        border-radius: 0 8px 8px 0 !important;
+        color: var(--etp-text-primary) !important;
+    }}
+
+    [data-testid="stMetric"] {{
+        background-color: var(--etp-bg-card);
+        border: 1px solid var(--etp-border);
+        border-radius: 10px;
+        padding: 12px 14px;
+    }}
+
+    [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p {{
+        color: var(--etp-text-muted) !important;
+    }}
+
+    [data-testid="stMetricValue"] {{
+        color: var(--etp-text-primary) !important;
+    }}
+
+    [data-testid="stExpander"] {{
+        background-color: var(--etp-bg-card) !important;
+        border: 1px solid var(--etp-border) !important;
+        border-radius: 10px !important;
+    }}
+
+    [data-testid="stExpander"] summary, [data-testid="stExpander"] summary p {{
+        color: var(--etp-text-primary) !important;
+    }}
+
+    .stButton > button[kind="secondary"],
+    .stDownloadButton > button {{
+        background-color: var(--etp-bg-card) !important;
+        color: var(--etp-text-primary) !important;
+        border: 1px solid var(--etp-border) !important;
+        border-radius: 8px !important;
+    }}
+
+    .stButton > button[kind="secondary"]:hover,
+    .stDownloadButton > button:hover {{
+        background-color: var(--etp-bg-card-hover) !important;
+        border-color: var(--etp-accent) !important;
+    }}
+
+    .stButton > button[kind="primary"] {{
+        background-color: var(--etp-accent) !important;
+        color: #ffffff !important;
+        border: 1px solid var(--etp-accent) !important;
+        border-radius: 8px !important;
+    }}
+
+    .stButton > button[kind="primary"]:hover {{
+        background-color: var(--etp-accent-hover) !important;
+    }}
+
+    [data-baseweb="select"] > div {{
+        background-color: var(--etp-bg-card) !important;
+        color: var(--etp-text-primary) !important;
+        border-color: var(--etp-border) !important;
+    }}
+
+    [data-baseweb="select"] span, [data-baseweb="select"] svg {{
+        color: var(--etp-text-primary) !important;
+        fill: var(--etp-text-primary) !important;
+    }}
+
+    [data-baseweb="popover"], [data-baseweb="menu"], ul[role="listbox"] {{
+        background-color: var(--etp-bg-card) !important;
+        color: var(--etp-text-primary) !important;
+    }}
+
+    li[role="option"] {{
+        background-color: var(--etp-bg-card) !important;
+        color: var(--etp-text-primary) !important;
+    }}
+
+    li[role="option"]:hover {{
+        background-color: var(--etp-bg-card-hover) !important;
+    }}
+
+    [data-baseweb="tab-list"] {{
+        border-bottom: 1px solid var(--etp-border);
+    }}
+
+    [data-baseweb="tab"] {{
+        color: var(--etp-text-muted) !important;
+    }}
+
+    [data-baseweb="tab"][aria-selected="true"] {{
+        color: var(--etp-accent) !important;
+    }}
+
+    .rec-card {{
+        padding: 14px 16px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        color: var(--etp-text-primary);
+        border: 1px solid var(--etp-border);
+    }}
+
+    .rec-card-high {{
+        background: {palette['rec_bg']};
+        border-left: 4px solid {palette['rec_border']};
+    }}
+    </style>
+    """
+
+
+def style_plotly(fig: go.Figure, height: int = None) -> go.Figure:
+    """Apply consistent Light/Dark styling to Plotly charts."""
+    dark = is_dark_theme()
+    font_color = "#f8fafc" if dark else "#0f172a"
+    grid_color = "rgba(148, 163, 184, 0.18)" if dark else "rgba(15, 23, 42, 0.10)"
+
+    layout_kwargs = dict(
+        template="plotly_dark" if dark else "plotly_white",
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(color=font_color),
+        xaxis=dict(gridcolor=grid_color),
+        yaxis=dict(gridcolor=grid_color),
+    )
+    if height is not None:
+        layout_kwargs["height"] = height
+    fig.update_layout(**layout_kwargs)
+    return fig
+
+
+def render_top_bar():
+    """Render top-right Light/Dark mode toggle button."""
+    _, right_col = st.columns([6.5, 1.5])
+    with right_col:
+        dark = is_dark_theme()
+        btn_label = "☀️ Light Mode" if dark else "🌙 Dark Mode"
+        if st.button(btn_label, key="theme_toggle_btn", use_container_width=True):
+            st.session_state.theme = "light" if dark else "dark"
+            st.rerun()
 
 
 
@@ -113,23 +343,11 @@ def render_sidebar():
         if "page" not in st.session_state:
             st.session_state.page = "Home"
 
-        if st.button("🏠 Home", use_container_width=True):
-            st.session_state.page = "Home"
-
-        if st.button("📂 Data Explorer", use_container_width=True):
-            st.session_state.page = "Data Explorer"
-
-        if st.button("📊 Exploratory Analysis", use_container_width=True):
-            st.session_state.page = "EDA"
-
-        if st.button("🔮 Demand Prediction", use_container_width=True):
-            st.session_state.page = "Prediction"
-
-        if st.button("🗺️ Ghost Hotspots", use_container_width=True):
-            st.session_state.page = "Hotspots"
-
-        if st.button("💡 Recommendations", use_container_width=True):
-            st.session_state.page = "Recommendations"
+        for label, page_key in NAV_ITEMS:
+            btn_type = "primary" if st.session_state.page == page_key else "secondary"
+            if st.button(label, key=f"nav_{page_key}", use_container_width=True, type=btn_type):
+                st.session_state.page = page_key
+                st.rerun()
 
         st.write("---")
         st.write("**Tech Stack:** Python, Streamlit, TensorFlow, Scikit-learn")
@@ -159,7 +377,7 @@ def page_home(df: pd.DataFrame, metrics: dict):
 
     # ── KPI Cards ──
     st.markdown("#### 📈 Dataset Overview")
-    c1, c2, c3, c4, c5 = st.columns(5)
+    c1, c2, c3, c4, c5 = st.columns([1, 1, 1.1, 1.2, 1.8])
 
     n_routes    = df["route_id"].nunique() if "route_id" in df.columns else "—"
     n_stops     = df["stop_id"].nunique() if "stop_id" in df.columns else "—"
@@ -218,10 +436,9 @@ def page_home(df: pd.DataFrame, metrics: dict):
             title="Distribution of Hourly Passenger Counts"
         )
         fig.update_layout(
-            
             margin=dict(t=40, b=20, l=20, r=20),
-            height=300
         )
+        style_plotly(fig, height=300)
         st.plotly_chart(fig, use_container_width=True)
 
 
@@ -332,10 +549,8 @@ def page_eda(df: pd.DataFrame):
             labels={"hour": "Hour of Day", "passenger_count": "Avg Passenger Count"},
             title="Average Hourly Passenger Demand"
         )
-        fig_hour.update_layout(
-            
-            coloraxis_showscale=False, height=350
-        )
+        fig_hour.update_layout(coloraxis_showscale=False)
+        style_plotly(fig_hour, height=350)
         st.plotly_chart(fig_hour, use_container_width=True)
 
         st.markdown("##### Daily Demand Pattern")
@@ -350,10 +565,8 @@ def page_eda(df: pd.DataFrame):
                 labels={"day_name": "Day of Week", "passenger_count": "Avg Demand"},
                 title="Average Daily Passenger Demand"
             )
-            fig_day.update_layout(
-                
-                coloraxis_showscale=False, height=350
-            )
+            fig_day.update_layout(coloraxis_showscale=False)
+            style_plotly(fig_day, height=350)
             st.plotly_chart(fig_day, use_container_width=True)
 
         st.markdown("##### Monthly Trend")
@@ -374,9 +587,9 @@ def page_eda(df: pd.DataFrame):
             fig_month.update_layout(
                 title="Monthly Passenger Demand Trend",
                 xaxis_title="Month", yaxis_title="Passenger Count",
-                 height=350,
                 legend=dict(orientation="h", yanchor="bottom", y=1.02)
             )
+            style_plotly(fig_month, height=350)
             st.plotly_chart(fig_month, use_container_width=True)
 
     # ── Tab 2: Route Analysis ──
@@ -396,10 +609,8 @@ def page_eda(df: pd.DataFrame):
                 labels={"passenger_count": "Avg Demand/hr", "route_name": "Route"},
                 title="Average Passenger Demand by Route"
             )
-            fig_route.update_layout(
-                
-                height=500, coloraxis_showscale=False
-            )
+            fig_route.update_layout(coloraxis_showscale=False)
+            style_plotly(fig_route, height=500)
             st.plotly_chart(fig_route, use_container_width=True)
 
         st.markdown("##### Peak vs Off-Peak Demand by Route")
@@ -413,10 +624,8 @@ def page_eda(df: pd.DataFrame):
                 labels={"passenger_count": "Avg Demand", "route_name": "Route"},
                 title="Peak vs Off-Peak Demand by Route"
             )
-            fig_peak.update_layout(
-                
-                xaxis_tickangle=-30, height=400
-            )
+            fig_peak.update_layout(xaxis_tickangle=-30)
+            style_plotly(fig_peak, height=400)
             st.plotly_chart(fig_peak, use_container_width=True)
 
     # ── Tab 3: Weather & Events ──
@@ -436,10 +645,8 @@ def page_eda(df: pd.DataFrame):
                 labels={"weather_condition": "Weather", "passenger_count": "Avg Demand"},
                 title="Impact of Weather on Passenger Demand"
             )
-            fig_weather.update_layout(
-                
-                coloraxis_showscale=False, height=350
-            )
+            fig_weather.update_layout(coloraxis_showscale=False)
+            style_plotly(fig_weather, height=350)
             st.plotly_chart(fig_weather, use_container_width=True)
 
         col1, col2 = st.columns(2)
@@ -453,14 +660,16 @@ def page_eda(df: pd.DataFrame):
                     color_discrete_sequence=["#3f5efb", "#e74c3c"],
                     title="Avg Demand: Holiday vs Non-Holiday"
                 )
-                fig_hol.update_layout(height=320)
+                style_plotly(fig_hol, height=320)
                 st.plotly_chart(fig_hol, use_container_width=True)
 
         with col2:
             st.markdown("##### Event Impact on Demand")
             if "event_weight" in df.columns:
-                df["has_event"] = (df["event_weight"] > 0).map({True: "Event Day", False: "No Event"})
-                event_avg = df.groupby("has_event")["passenger_count"].mean().reset_index()
+                event_df = df.assign(
+                    has_event=(df["event_weight"] > 0).map({True: "Event Day", False: "No Event"})
+                )
+                event_avg = event_df.groupby("has_event")["passenger_count"].mean().reset_index()
                 fig_ev = px.bar(
                     event_avg, x="has_event", y="passenger_count",
                     color="has_event",
@@ -468,10 +677,8 @@ def page_eda(df: pd.DataFrame):
                     labels={"passenger_count": "Avg Demand", "has_event": ""},
                     title="Event vs Non-Event Day Demand"
                 )
-                fig_ev.update_layout(
-                    
-                    showlegend=False, height=320
-                )
+                fig_ev.update_layout(showlegend=False)
+                style_plotly(fig_ev, height=320)
                 st.plotly_chart(fig_ev, use_container_width=True)
 
         st.markdown("##### Temperature vs Passenger Demand")
@@ -484,9 +691,7 @@ def page_eda(df: pd.DataFrame):
                 labels={"temperature_c": "Temperature (°C)", "passenger_count": "Passenger Count"},
                 title="Temperature vs Passenger Demand (sample)"
             )
-            fig_temp.update_layout(
-                 height=380
-            )
+            style_plotly(fig_temp, height=380)
             st.plotly_chart(fig_temp, use_container_width=True)
 
     # ── Tab 4: Correlation ──
@@ -508,7 +713,7 @@ def page_eda(df: pd.DataFrame):
                 zmin=-1, zmax=1,
                 title="Pearson Correlation Matrix of Features"
             )
-            fig_corr.update_layout(height=550)
+            style_plotly(fig_corr, height=550)
             st.plotly_chart(fig_corr, use_container_width=True)
         else:
             st.info("Run feature_engineering.py to see full correlation matrix.")
@@ -652,7 +857,8 @@ def page_prediction(df: pd.DataFrame):
                         }
                     }
                 ))
-                fig_gauge.update_layout(height=280, margin=dict(t=40, b=20, l=40, r=40))
+                fig_gauge.update_layout(margin=dict(t=40, b=20, l=40, r=40))
+                style_plotly(fig_gauge, height=280)
                 st.plotly_chart(fig_gauge, use_container_width=True)
 
     # ── Methodology explanation ──
@@ -697,11 +903,28 @@ def page_hotspots(df: pd.DataFrame):
     # ── Folium Map ──
     st.markdown("#### 🗺️ Interactive Map")
     if HOTSPOT_MAP_PATH.exists():
-        from streamlit_folium import st_folium
-        import folium
         # Load the saved map HTML
         with open(HOTSPOT_MAP_PATH, "r", encoding="utf-8") as f:
             map_html = f.read()
+
+        # Apply matching dark-mode styling to OpenStreetMap tiles & legend when in Dark Mode
+        if is_dark_theme():
+            dark_map_css = """
+            <style>
+            .leaflet-container { background: #0f172a !important; }
+            .leaflet-tile-pane {
+                filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+            }
+            #etp-map-legend {
+                background: #1e293b !important;
+                color: #f8fafc !important;
+                border-color: #334155 !important;
+            }
+            </style>
+            </head>
+            """
+            map_html = map_html.replace("</head>", dark_map_css, 1)
+
         st.components.v1.html(map_html, height=520, scrolling=False)
         st.caption("🔴 Red markers = Ghost Hotspots | Heatmap intensity = demand level | Click markers for stop details")
     else:
@@ -853,13 +1076,20 @@ def page_recommendations(df: pd.DataFrame):
 # MAIN APP ENTRY POINT
 # ═══════════════════════════════════════════════
 def main():
+    if "theme" not in st.session_state:
+        st.session_state.theme = "dark"
+
+    # Inject Light/Dark theme CSS
+    st.markdown(get_theme_css(is_dark_theme()), unsafe_allow_html=True)
+
     # Load data
     with st.spinner("Loading data..."):
         df      = load_data()
         metrics = load_model_metrics()
 
-    # Render sidebar and get selected page
+    # Render sidebar and top-right theme toggle
     page = render_sidebar()
+    render_top_bar()
 
     # Route to correct page
     if page == "Home":

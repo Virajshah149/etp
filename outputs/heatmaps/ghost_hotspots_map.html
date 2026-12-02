@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_be1aa849cf14ac4cd76248f922a591d9 {
+                #map_94909adfa6ebe1c7269e0c989855ad86 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -55,8 +55,8 @@
 <body>
     
     
-    <div style='position:fixed; bottom:30px; left:30px; z-index:1000;
-                background:white; padding:12px 18px; border-radius:8px;
+    <div id='etp-map-legend' style='position:fixed; bottom:30px; left:30px; z-index:1000;
+                background:white; color:#1f2937; padding:12px 18px; border-radius:8px;
                 border:1px solid #ccc; font-family:sans-serif; font-size:13px;
                 box-shadow: 2px 2px 6px rgba(0,0,0,0.2)'>
         <b>🗺️ Eco-Transit Pulse — Map Legend</b><br><br>
@@ -70,14 +70,14 @@
     </div>
     
     
-            <div class="folium-map" id="map_be1aa849cf14ac4cd76248f922a591d9" ></div>
+            <div class="folium-map" id="map_94909adfa6ebe1c7269e0c989855ad86" ></div>
         
 </body>
 <script>
     
     
-            var map_be1aa849cf14ac4cd76248f922a591d9 = L.map(
-                "map_be1aa849cf14ac4cd76248f922a591d9",
+            var map_94909adfa6ebe1c7269e0c989855ad86 = L.map(
+                "map_94909adfa6ebe1c7269e0c989855ad86",
                 {
                     center: [12.9716, 77.5946],
                     crs: L.CRS.EPSG3857,
@@ -94,15 +94,15 @@
 
         
     
-            var tile_layer_5dfa72cef72e4c2131786dfb1d73bdeb = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+            var tile_layer_39c7f952871e916fec0cda8cd76e4578 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
-  "maxZoom": 20,
-  "maxNativeZoom": 20,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
-  "subdomains": "abcd",
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
@@ -111,10 +111,10 @@
             );
         
     
-            tile_layer_5dfa72cef72e4c2131786dfb1d73bdeb.addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            tile_layer_39c7f952871e916fec0cda8cd76e4578.addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var heat_map_172a2db57c71f1a27b1b1179336f1326 = L.heatLayer(
+            var heat_map_e5ccf0ca800410bb9455bc71d5bba757 = L.heatLayer(
                 [[12.9767, 77.5713, 53.23], [12.983, 77.5994, 44.48], [12.9698, 77.7499, 50.5], [12.8399, 77.677, 45.52], [12.9591, 77.7012, 42.56], [12.868, 77.597, 43.49], [12.9352, 77.6245, 39.38], [12.9116, 77.6474, 39.65], [12.9308, 77.583, 43.56], [12.9165, 77.6101, 39.69], [12.9175, 77.6229, 37.69], [12.9784, 77.6408, 40.72], [12.9942, 77.5516, 37.73], [13.0234, 77.539, 35.87], [13.0358, 77.597, 37.66], [13.1004, 77.5963, 30.0], [12.906, 77.4822, 48.47], [12.9757, 77.6063, 43.43], [12.9259, 77.566, 40.57], [13.0588, 77.5539, 30.99], [12.9607, 77.6395, 36.79], [13.045, 77.623, 34.81], [13.032, 77.523, 27.16], [13.1979, 77.7063, 27.07], [12.711, 77.6956, 31.02], [12.9102, 77.6877, 37.68], [12.9615, 77.5757, 49.42], [12.95, 77.583, 43.64], [12.9539, 77.5978, 47.38], [12.9627, 77.603, 46.46]],
                 {
   "minOpacity": 0.5,
@@ -130,17 +130,17 @@
             );
         
     
-            heat_map_172a2db57c71f1a27b1b1179336f1326.addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            heat_map_e5ccf0ca800410bb9455bc71d5bba757.addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var marker_89f04b13a075de8e3d4549cb89aad1e3 = L.marker(
+            var marker_a305883773d8c7a0bd1555ea1587462b = L.marker(
                 [12.9767, 77.5713],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_854c12bf9d8a507f261f89d6daaa487e = L.AwesomeMarkers.icon(
+            var icon_04c14797d57f3e7d54fe628e368e9dbf = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -151,24 +151,24 @@
             );
         
     
-        var popup_e951bb43252d250ae8e33e72a819922d = L.popup({
+        var popup_8b7fc78c6af82b06473020293f592a30 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_3652c73e55ebaa8af777b385067273b5 = $(`<div id="html_3652c73e55ebaa8af777b385067273b5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Kempegowda Bus Station</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S001<br>             <b>Avg Demand:</b> 53 passengers/hr<br>             <b>Peak Demand:</b> 114 passengers/hr<br>             <b>Routes Served:</b> 4<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_e951bb43252d250ae8e33e72a819922d.setContent(html_3652c73e55ebaa8af777b385067273b5);
+                var html_124ab89cd3f303ce96d88ffb91be4c50 = $(`<div id="html_124ab89cd3f303ce96d88ffb91be4c50" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Kempegowda Bus Station</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S001<br>             <b>Avg Demand:</b> 53 passengers/hr<br>             <b>Peak Demand:</b> 114 passengers/hr<br>             <b>Routes Served:</b> 4<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_8b7fc78c6af82b06473020293f592a30.setContent(html_124ab89cd3f303ce96d88ffb91be4c50);
             
         
 
-        marker_89f04b13a075de8e3d4549cb89aad1e3.bindPopup(popup_e951bb43252d250ae8e33e72a819922d)
+        marker_a305883773d8c7a0bd1555ea1587462b.bindPopup(popup_8b7fc78c6af82b06473020293f592a30)
         ;
 
         
     
     
-            marker_89f04b13a075de8e3d4549cb89aad1e3.bindTooltip(
+            marker_a305883773d8c7a0bd1555ea1587462b.bindTooltip(
                 `<div>
                      Kempegowda Bus Station | 53 pass/hr
                  </div>`,
@@ -178,17 +178,17 @@
             );
         
     
-                marker_89f04b13a075de8e3d4549cb89aad1e3.setIcon(icon_854c12bf9d8a507f261f89d6daaa487e);
+                marker_a305883773d8c7a0bd1555ea1587462b.setIcon(icon_04c14797d57f3e7d54fe628e368e9dbf);
             
     
-            var marker_5eb7c8e00e18734bdb31727e6dadcfa1 = L.marker(
+            var marker_77242aac252c0660f6ac394ca1d98d19 = L.marker(
                 [12.983, 77.5994],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_7d0c5adc6b1d5349974c3fe33a784157 = L.AwesomeMarkers.icon(
+            var icon_7656bcc961b1613fbb545dd4fefff934 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -199,24 +199,24 @@
             );
         
     
-        var popup_31c51eb02f4c0b892ee8e252e266658e = L.popup({
+        var popup_15cc70e8c31f263f9c0a5ce1c38cf33a = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_beabc3f51ec271dafb3e54ae86377971 = $(`<div id="html_beabc3f51ec271dafb3e54ae86377971" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Shivajinagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S002<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 95 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_31c51eb02f4c0b892ee8e252e266658e.setContent(html_beabc3f51ec271dafb3e54ae86377971);
+                var html_615b7e676d88cd93fbca524fd6f2e38d = $(`<div id="html_615b7e676d88cd93fbca524fd6f2e38d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Shivajinagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S002<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 95 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_15cc70e8c31f263f9c0a5ce1c38cf33a.setContent(html_615b7e676d88cd93fbca524fd6f2e38d);
             
         
 
-        marker_5eb7c8e00e18734bdb31727e6dadcfa1.bindPopup(popup_31c51eb02f4c0b892ee8e252e266658e)
+        marker_77242aac252c0660f6ac394ca1d98d19.bindPopup(popup_15cc70e8c31f263f9c0a5ce1c38cf33a)
         ;
 
         
     
     
-            marker_5eb7c8e00e18734bdb31727e6dadcfa1.bindTooltip(
+            marker_77242aac252c0660f6ac394ca1d98d19.bindTooltip(
                 `<div>
                      Shivajinagar | 44 pass/hr
                  </div>`,
@@ -226,17 +226,17 @@
             );
         
     
-                marker_5eb7c8e00e18734bdb31727e6dadcfa1.setIcon(icon_7d0c5adc6b1d5349974c3fe33a784157);
+                marker_77242aac252c0660f6ac394ca1d98d19.setIcon(icon_7656bcc961b1613fbb545dd4fefff934);
             
     
-            var marker_d8f2f47c8dd6ba499a145216ed5b6f43 = L.marker(
+            var marker_0e256453ee8ae2872bb95221a2b6525e = L.marker(
                 [12.9698, 77.7499],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_ca9d03837e13603b70dffc8c5eed459c = L.AwesomeMarkers.icon(
+            var icon_b71149e31af9dc632d5427e831aa9eb7 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -247,24 +247,24 @@
             );
         
     
-        var popup_40dd6968d6a4ba71b3d00d632671ae7d = L.popup({
+        var popup_9814a3eb64c2567dc200d106eb38ae15 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_3e3c0c7f77681f24b39f9f34f4d44a7b = $(`<div id="html_3e3c0c7f77681f24b39f9f34f4d44a7b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Whitefield</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S003<br>             <b>Avg Demand:</b> 50 passengers/hr<br>             <b>Peak Demand:</b> 107 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_40dd6968d6a4ba71b3d00d632671ae7d.setContent(html_3e3c0c7f77681f24b39f9f34f4d44a7b);
+                var html_97be5b02483c8e38d833b09254da22d6 = $(`<div id="html_97be5b02483c8e38d833b09254da22d6" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Whitefield</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S003<br>             <b>Avg Demand:</b> 50 passengers/hr<br>             <b>Peak Demand:</b> 107 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_9814a3eb64c2567dc200d106eb38ae15.setContent(html_97be5b02483c8e38d833b09254da22d6);
             
         
 
-        marker_d8f2f47c8dd6ba499a145216ed5b6f43.bindPopup(popup_40dd6968d6a4ba71b3d00d632671ae7d)
+        marker_0e256453ee8ae2872bb95221a2b6525e.bindPopup(popup_9814a3eb64c2567dc200d106eb38ae15)
         ;
 
         
     
     
-            marker_d8f2f47c8dd6ba499a145216ed5b6f43.bindTooltip(
+            marker_0e256453ee8ae2872bb95221a2b6525e.bindTooltip(
                 `<div>
                      Whitefield | 50 pass/hr
                  </div>`,
@@ -274,17 +274,17 @@
             );
         
     
-                marker_d8f2f47c8dd6ba499a145216ed5b6f43.setIcon(icon_ca9d03837e13603b70dffc8c5eed459c);
+                marker_0e256453ee8ae2872bb95221a2b6525e.setIcon(icon_b71149e31af9dc632d5427e831aa9eb7);
             
     
-            var marker_b8ef64fa8f80db91abcaf4237faefa5e = L.marker(
+            var marker_ed7edaaddca8037c53709f23ec1b0f23 = L.marker(
                 [12.8399, 77.677],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_b950014385239469af82dbcf9fa98231 = L.AwesomeMarkers.icon(
+            var icon_7ee9d4170f95310b296c24cce6098fb9 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -295,24 +295,24 @@
             );
         
     
-        var popup_04487f1c9e79fde2f698948e0d127fce = L.popup({
+        var popup_f8adca2f6570b89d47a896151d4d7335 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_740835ed7e284b7b1b34eba3e74e5273 = $(`<div id="html_740835ed7e284b7b1b34eba3e74e5273" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Electronic City</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S004<br>             <b>Avg Demand:</b> 46 passengers/hr<br>             <b>Peak Demand:</b> 98 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_04487f1c9e79fde2f698948e0d127fce.setContent(html_740835ed7e284b7b1b34eba3e74e5273);
+                var html_208f4740f436739f03ee360809bdd5c6 = $(`<div id="html_208f4740f436739f03ee360809bdd5c6" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Electronic City</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S004<br>             <b>Avg Demand:</b> 46 passengers/hr<br>             <b>Peak Demand:</b> 98 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_f8adca2f6570b89d47a896151d4d7335.setContent(html_208f4740f436739f03ee360809bdd5c6);
             
         
 
-        marker_b8ef64fa8f80db91abcaf4237faefa5e.bindPopup(popup_04487f1c9e79fde2f698948e0d127fce)
+        marker_ed7edaaddca8037c53709f23ec1b0f23.bindPopup(popup_f8adca2f6570b89d47a896151d4d7335)
         ;
 
         
     
     
-            marker_b8ef64fa8f80db91abcaf4237faefa5e.bindTooltip(
+            marker_ed7edaaddca8037c53709f23ec1b0f23.bindTooltip(
                 `<div>
                      Electronic City | 46 pass/hr
                  </div>`,
@@ -322,17 +322,17 @@
             );
         
     
-                marker_b8ef64fa8f80db91abcaf4237faefa5e.setIcon(icon_b950014385239469af82dbcf9fa98231);
+                marker_ed7edaaddca8037c53709f23ec1b0f23.setIcon(icon_7ee9d4170f95310b296c24cce6098fb9);
             
     
-            var marker_a9cfadcdf6e2cc9fa79a72ebeed3e8c4 = L.marker(
+            var marker_28df977502089400cb20b8f111454335 = L.marker(
                 [12.9591, 77.7012],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_70220f4c00bba259a42b4b209d587a6f = L.AwesomeMarkers.icon(
+            var icon_a6d39b765f6ea06868eed81d64f21cf4 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -343,24 +343,24 @@
             );
         
     
-        var popup_e9cb68996482a2242b72188859e7e1d8 = L.popup({
+        var popup_c7183f311ccd78ad8d21aaaf8390b4b6 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_413612e879e8a51fa6bd22aaec60f683 = $(`<div id="html_413612e879e8a51fa6bd22aaec60f683" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Marathahalli Bridge</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S005<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 91 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_e9cb68996482a2242b72188859e7e1d8.setContent(html_413612e879e8a51fa6bd22aaec60f683);
+                var html_e52a33176a572be428e7c8d3c5523720 = $(`<div id="html_e52a33176a572be428e7c8d3c5523720" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Marathahalli Bridge</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S005<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 91 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_c7183f311ccd78ad8d21aaaf8390b4b6.setContent(html_e52a33176a572be428e7c8d3c5523720);
             
         
 
-        marker_a9cfadcdf6e2cc9fa79a72ebeed3e8c4.bindPopup(popup_e9cb68996482a2242b72188859e7e1d8)
+        marker_28df977502089400cb20b8f111454335.bindPopup(popup_c7183f311ccd78ad8d21aaaf8390b4b6)
         ;
 
         
     
     
-            marker_a9cfadcdf6e2cc9fa79a72ebeed3e8c4.bindTooltip(
+            marker_28df977502089400cb20b8f111454335.bindTooltip(
                 `<div>
                      Marathahalli Bridge | 43 pass/hr
                  </div>`,
@@ -370,17 +370,17 @@
             );
         
     
-                marker_a9cfadcdf6e2cc9fa79a72ebeed3e8c4.setIcon(icon_70220f4c00bba259a42b4b209d587a6f);
+                marker_28df977502089400cb20b8f111454335.setIcon(icon_a6d39b765f6ea06868eed81d64f21cf4);
             
     
-            var marker_29cb21b9850ff3e79d896daf90c541f5 = L.marker(
+            var marker_e9805929c110a316008c992bd3e26f6c = L.marker(
                 [12.868, 77.597],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_2230915fe7a4b0feacbebe65802633c8 = L.AwesomeMarkers.icon(
+            var icon_724b03a3971b1cf3bdb999b089d0d361 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -391,24 +391,24 @@
             );
         
     
-        var popup_ab7420c16772e181ef600af86704698c = L.popup({
+        var popup_7a91b39ad691c1cd210f13728563c63f = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_2146697f2784b2130dd7ab6131ce81fe = $(`<div id="html_2146697f2784b2130dd7ab6131ce81fe" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Bannerghatta Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S006<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_ab7420c16772e181ef600af86704698c.setContent(html_2146697f2784b2130dd7ab6131ce81fe);
+                var html_6f1b880aefc665f7318e5417ba2ffd7f = $(`<div id="html_6f1b880aefc665f7318e5417ba2ffd7f" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Bannerghatta Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S006<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_7a91b39ad691c1cd210f13728563c63f.setContent(html_6f1b880aefc665f7318e5417ba2ffd7f);
             
         
 
-        marker_29cb21b9850ff3e79d896daf90c541f5.bindPopup(popup_ab7420c16772e181ef600af86704698c)
+        marker_e9805929c110a316008c992bd3e26f6c.bindPopup(popup_7a91b39ad691c1cd210f13728563c63f)
         ;
 
         
     
     
-            marker_29cb21b9850ff3e79d896daf90c541f5.bindTooltip(
+            marker_e9805929c110a316008c992bd3e26f6c.bindTooltip(
                 `<div>
                      Bannerghatta Road | 43 pass/hr
                  </div>`,
@@ -418,17 +418,17 @@
             );
         
     
-                marker_29cb21b9850ff3e79d896daf90c541f5.setIcon(icon_2230915fe7a4b0feacbebe65802633c8);
+                marker_e9805929c110a316008c992bd3e26f6c.setIcon(icon_724b03a3971b1cf3bdb999b089d0d361);
             
     
-            var marker_db94597953861024ea4c8896425d1222 = L.marker(
+            var marker_926ad84aed3b621f52d839fc6a85df97 = L.marker(
                 [12.9352, 77.6245],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_b786abd6607c40b53c06ee4a49ecb5b7 = L.AwesomeMarkers.icon(
+            var icon_4654d59686d4511da63e3fdc94690a04 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -439,24 +439,24 @@
             );
         
     
-        var popup_6be330af27083053f7c17112c882cf25 = L.popup({
+        var popup_67c6402f43f8b76c45822fe344389929 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_502497c111bd6301609e2b1b85786411 = $(`<div id="html_502497c111bd6301609e2b1b85786411" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Koramangala 1st Block</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S007<br>             <b>Avg Demand:</b> 39 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_6be330af27083053f7c17112c882cf25.setContent(html_502497c111bd6301609e2b1b85786411);
+                var html_f4d6366d231c30fd5d20202342e45908 = $(`<div id="html_f4d6366d231c30fd5d20202342e45908" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Koramangala 1st Block</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S007<br>             <b>Avg Demand:</b> 39 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_67c6402f43f8b76c45822fe344389929.setContent(html_f4d6366d231c30fd5d20202342e45908);
             
         
 
-        marker_db94597953861024ea4c8896425d1222.bindPopup(popup_6be330af27083053f7c17112c882cf25)
+        marker_926ad84aed3b621f52d839fc6a85df97.bindPopup(popup_67c6402f43f8b76c45822fe344389929)
         ;
 
         
     
     
-            marker_db94597953861024ea4c8896425d1222.bindTooltip(
+            marker_926ad84aed3b621f52d839fc6a85df97.bindTooltip(
                 `<div>
                      Koramangala 1st Block | 39 pass/hr
                  </div>`,
@@ -466,17 +466,17 @@
             );
         
     
-                marker_db94597953861024ea4c8896425d1222.setIcon(icon_b786abd6607c40b53c06ee4a49ecb5b7);
+                marker_926ad84aed3b621f52d839fc6a85df97.setIcon(icon_4654d59686d4511da63e3fdc94690a04);
             
     
-            var marker_5ed7e13d53c4e0fb54ffd12396e04d45 = L.marker(
+            var marker_b570cbdc11cbccf441f34c469bf8fdbc = L.marker(
                 [12.9116, 77.6474],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_1635227b1546e91bb712f11b30af16ae = L.AwesomeMarkers.icon(
+            var icon_b76945616bbb20b42ce501b42f284cc1 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -487,24 +487,24 @@
             );
         
     
-        var popup_765fdd017caf44642345c2113ab28809 = L.popup({
+        var popup_f39a18ab566d1f98beddb009a0793d97 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_5e77c346debd5804b4a18e67e5c47771 = $(`<div id="html_5e77c346debd5804b4a18e67e5c47771" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>HSR Layout</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S008<br>             <b>Avg Demand:</b> 40 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_765fdd017caf44642345c2113ab28809.setContent(html_5e77c346debd5804b4a18e67e5c47771);
+                var html_af6971fcbf90fdb79dfc8ee7390a6e6c = $(`<div id="html_af6971fcbf90fdb79dfc8ee7390a6e6c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>HSR Layout</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S008<br>             <b>Avg Demand:</b> 40 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_f39a18ab566d1f98beddb009a0793d97.setContent(html_af6971fcbf90fdb79dfc8ee7390a6e6c);
             
         
 
-        marker_5ed7e13d53c4e0fb54ffd12396e04d45.bindPopup(popup_765fdd017caf44642345c2113ab28809)
+        marker_b570cbdc11cbccf441f34c469bf8fdbc.bindPopup(popup_f39a18ab566d1f98beddb009a0793d97)
         ;
 
         
     
     
-            marker_5ed7e13d53c4e0fb54ffd12396e04d45.bindTooltip(
+            marker_b570cbdc11cbccf441f34c469bf8fdbc.bindTooltip(
                 `<div>
                      HSR Layout | 40 pass/hr
                  </div>`,
@@ -514,17 +514,17 @@
             );
         
     
-                marker_5ed7e13d53c4e0fb54ffd12396e04d45.setIcon(icon_1635227b1546e91bb712f11b30af16ae);
+                marker_b570cbdc11cbccf441f34c469bf8fdbc.setIcon(icon_b76945616bbb20b42ce501b42f284cc1);
             
     
-            var marker_dd9ea826e1abead8b4f1599e484e723c = L.marker(
+            var marker_3381b66dc1e943b4ff1e79ea3eae46f3 = L.marker(
                 [12.9308, 77.583],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_6cd19427a8222fe455227a257e3a1703 = L.AwesomeMarkers.icon(
+            var icon_3f3a7cc819bce7904d98fc9a4149a338 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -535,24 +535,24 @@
             );
         
     
-        var popup_a6f6e96e7ad3081a24a78d9c9252d8a6 = L.popup({
+        var popup_8b09ae941c9d3189d9e2a78d068af816 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_82217fca37e58de9f89c0fc8e12d6bd2 = $(`<div id="html_82217fca37e58de9f89c0fc8e12d6bd2" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Jayanagar 4th Block</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S009<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 93 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_a6f6e96e7ad3081a24a78d9c9252d8a6.setContent(html_82217fca37e58de9f89c0fc8e12d6bd2);
+                var html_1c618aac699bd96b40b33eeedc09e72a = $(`<div id="html_1c618aac699bd96b40b33eeedc09e72a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Jayanagar 4th Block</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S009<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 93 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_8b09ae941c9d3189d9e2a78d068af816.setContent(html_1c618aac699bd96b40b33eeedc09e72a);
             
         
 
-        marker_dd9ea826e1abead8b4f1599e484e723c.bindPopup(popup_a6f6e96e7ad3081a24a78d9c9252d8a6)
+        marker_3381b66dc1e943b4ff1e79ea3eae46f3.bindPopup(popup_8b09ae941c9d3189d9e2a78d068af816)
         ;
 
         
     
     
-            marker_dd9ea826e1abead8b4f1599e484e723c.bindTooltip(
+            marker_3381b66dc1e943b4ff1e79ea3eae46f3.bindTooltip(
                 `<div>
                      Jayanagar 4th Block | 44 pass/hr
                  </div>`,
@@ -562,17 +562,17 @@
             );
         
     
-                marker_dd9ea826e1abead8b4f1599e484e723c.setIcon(icon_6cd19427a8222fe455227a257e3a1703);
+                marker_3381b66dc1e943b4ff1e79ea3eae46f3.setIcon(icon_3f3a7cc819bce7904d98fc9a4149a338);
             
     
-            var marker_1b79a11e40e050c6cbde024194c16e8e = L.marker(
+            var marker_b50624ce4eee311092c95cde1d302f4d = L.marker(
                 [12.9165, 77.6101],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_2e0536fc9772bbae2e71d3af178cb352 = L.AwesomeMarkers.icon(
+            var icon_a24e372ebb5c41ef02993ccd38f2adc8 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -583,24 +583,24 @@
             );
         
     
-        var popup_9a0dbd0ae376b476000b1d71cb43d59d = L.popup({
+        var popup_7d794988eee37ae9f857eead82da297b = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_74c9c745e818bedbd2cf7fe70e1c6534 = $(`<div id="html_74c9c745e818bedbd2cf7fe70e1c6534" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>BTM Layout</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S010<br>             <b>Avg Demand:</b> 40 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_9a0dbd0ae376b476000b1d71cb43d59d.setContent(html_74c9c745e818bedbd2cf7fe70e1c6534);
+                var html_54dd19a49c040f923940b7bb6dc60d5f = $(`<div id="html_54dd19a49c040f923940b7bb6dc60d5f" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>BTM Layout</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S010<br>             <b>Avg Demand:</b> 40 passengers/hr<br>             <b>Peak Demand:</b> 84 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_7d794988eee37ae9f857eead82da297b.setContent(html_54dd19a49c040f923940b7bb6dc60d5f);
             
         
 
-        marker_1b79a11e40e050c6cbde024194c16e8e.bindPopup(popup_9a0dbd0ae376b476000b1d71cb43d59d)
+        marker_b50624ce4eee311092c95cde1d302f4d.bindPopup(popup_7d794988eee37ae9f857eead82da297b)
         ;
 
         
     
     
-            marker_1b79a11e40e050c6cbde024194c16e8e.bindTooltip(
+            marker_b50624ce4eee311092c95cde1d302f4d.bindTooltip(
                 `<div>
                      BTM Layout | 40 pass/hr
                  </div>`,
@@ -610,17 +610,17 @@
             );
         
     
-                marker_1b79a11e40e050c6cbde024194c16e8e.setIcon(icon_2e0536fc9772bbae2e71d3af178cb352);
+                marker_b50624ce4eee311092c95cde1d302f4d.setIcon(icon_a24e372ebb5c41ef02993ccd38f2adc8);
             
     
-            var marker_2582fa464ea4494fcea829a156b3f9d3 = L.marker(
+            var marker_260567244d9fcb038cf4c2e6880ba83a = L.marker(
                 [12.9175, 77.6229],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_011aec6d67d5ddade9001107e3cbbbc4 = L.AwesomeMarkers.icon(
+            var icon_1ecefa50330674ec735de9a049e0becb = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -631,24 +631,24 @@
             );
         
     
-        var popup_62390af6acc5a8eb623337da6826d282 = L.popup({
+        var popup_2165efbc6384d678eaaadede9edbce79 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_6ac5b6f7d43103fcb95c322e20c57484 = $(`<div id="html_6ac5b6f7d43103fcb95c322e20c57484" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Silk Board Junction</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S011<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 81 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_62390af6acc5a8eb623337da6826d282.setContent(html_6ac5b6f7d43103fcb95c322e20c57484);
+                var html_450d5d8b6e64b362c314c678f338b67e = $(`<div id="html_450d5d8b6e64b362c314c678f338b67e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Silk Board Junction</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S011<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 81 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_2165efbc6384d678eaaadede9edbce79.setContent(html_450d5d8b6e64b362c314c678f338b67e);
             
         
 
-        marker_2582fa464ea4494fcea829a156b3f9d3.bindPopup(popup_62390af6acc5a8eb623337da6826d282)
+        marker_260567244d9fcb038cf4c2e6880ba83a.bindPopup(popup_2165efbc6384d678eaaadede9edbce79)
         ;
 
         
     
     
-            marker_2582fa464ea4494fcea829a156b3f9d3.bindTooltip(
+            marker_260567244d9fcb038cf4c2e6880ba83a.bindTooltip(
                 `<div>
                      Silk Board Junction | 38 pass/hr
                  </div>`,
@@ -658,17 +658,17 @@
             );
         
     
-                marker_2582fa464ea4494fcea829a156b3f9d3.setIcon(icon_011aec6d67d5ddade9001107e3cbbbc4);
+                marker_260567244d9fcb038cf4c2e6880ba83a.setIcon(icon_1ecefa50330674ec735de9a049e0becb);
             
     
-            var marker_e228e6a71453325502cb5cb79090622f = L.marker(
+            var marker_bc2dc84b83727a3e092f2d45334e6a93 = L.marker(
                 [12.9784, 77.6408],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_5832ff623a4af8ec073701624b2eb3f3 = L.AwesomeMarkers.icon(
+            var icon_d4ae0a7311cb04e3e93ba82f67ff1bd3 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -679,24 +679,24 @@
             );
         
     
-        var popup_bde4a11e78b5bd284d34abb189399764 = L.popup({
+        var popup_82dc90051dc3c580bd6de1f4bd1c06f8 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_bfd59a5d84dc2d978df312f0afee3e3a = $(`<div id="html_bfd59a5d84dc2d978df312f0afee3e3a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Indiranagar 100ft Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S012<br>             <b>Avg Demand:</b> 41 passengers/hr<br>             <b>Peak Demand:</b> 86 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_bde4a11e78b5bd284d34abb189399764.setContent(html_bfd59a5d84dc2d978df312f0afee3e3a);
+                var html_f6bf454ba646ae7a5bf183d473d9e1b5 = $(`<div id="html_f6bf454ba646ae7a5bf183d473d9e1b5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Indiranagar 100ft Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S012<br>             <b>Avg Demand:</b> 41 passengers/hr<br>             <b>Peak Demand:</b> 86 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_82dc90051dc3c580bd6de1f4bd1c06f8.setContent(html_f6bf454ba646ae7a5bf183d473d9e1b5);
             
         
 
-        marker_e228e6a71453325502cb5cb79090622f.bindPopup(popup_bde4a11e78b5bd284d34abb189399764)
+        marker_bc2dc84b83727a3e092f2d45334e6a93.bindPopup(popup_82dc90051dc3c580bd6de1f4bd1c06f8)
         ;
 
         
     
     
-            marker_e228e6a71453325502cb5cb79090622f.bindTooltip(
+            marker_bc2dc84b83727a3e092f2d45334e6a93.bindTooltip(
                 `<div>
                      Indiranagar 100ft Road | 41 pass/hr
                  </div>`,
@@ -706,17 +706,17 @@
             );
         
     
-                marker_e228e6a71453325502cb5cb79090622f.setIcon(icon_5832ff623a4af8ec073701624b2eb3f3);
+                marker_bc2dc84b83727a3e092f2d45334e6a93.setIcon(icon_d4ae0a7311cb04e3e93ba82f67ff1bd3);
             
     
-            var marker_41ff1da14e3d078da9d8482256d2f618 = L.marker(
+            var marker_458f697a917f890c435560c4848b2027 = L.marker(
                 [12.9942, 77.5516],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_f6cc2419cbc2bbbc05724011f4a5138b = L.AwesomeMarkers.icon(
+            var icon_e2da8ed775dfb4d31760d71562eb3800 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -727,24 +727,24 @@
             );
         
     
-        var popup_33f43a9c6a392cc6b2892cb988faa5d5 = L.popup({
+        var popup_a758a9c50341d97d5289becd68c9dce6 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_f45da75477c8154f9b8ca796d8c1e292 = $(`<div id="html_f45da75477c8154f9b8ca796d8c1e292" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Rajajinagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S013<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 80 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_33f43a9c6a392cc6b2892cb988faa5d5.setContent(html_f45da75477c8154f9b8ca796d8c1e292);
+                var html_7ffb73ee05304bbca65bface1d684cab = $(`<div id="html_7ffb73ee05304bbca65bface1d684cab" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Rajajinagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S013<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 80 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_a758a9c50341d97d5289becd68c9dce6.setContent(html_7ffb73ee05304bbca65bface1d684cab);
             
         
 
-        marker_41ff1da14e3d078da9d8482256d2f618.bindPopup(popup_33f43a9c6a392cc6b2892cb988faa5d5)
+        marker_458f697a917f890c435560c4848b2027.bindPopup(popup_a758a9c50341d97d5289becd68c9dce6)
         ;
 
         
     
     
-            marker_41ff1da14e3d078da9d8482256d2f618.bindTooltip(
+            marker_458f697a917f890c435560c4848b2027.bindTooltip(
                 `<div>
                      Rajajinagar | 38 pass/hr
                  </div>`,
@@ -754,17 +754,17 @@
             );
         
     
-                marker_41ff1da14e3d078da9d8482256d2f618.setIcon(icon_f6cc2419cbc2bbbc05724011f4a5138b);
+                marker_458f697a917f890c435560c4848b2027.setIcon(icon_e2da8ed775dfb4d31760d71562eb3800);
             
     
-            var marker_fc0e9cf60963d5fa5d12cbcd4d3bebdc = L.marker(
+            var marker_7fe9790f2520cf080c4793234352277b = L.marker(
                 [13.0234, 77.539],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_3aed60ec12f5d99ceae7379a72b84623 = L.AwesomeMarkers.icon(
+            var icon_810ccd7e73b177315a1314bb63b57738 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -775,24 +775,24 @@
             );
         
     
-        var popup_f1b06695192b19b1a627675595ba3cb3 = L.popup({
+        var popup_02af50ee81c3aaf57fa917f6d183796c = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_327598584caf840fd8e300228584a086 = $(`<div id="html_327598584caf840fd8e300228584a086" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Yeshwantpur Circle</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S014<br>             <b>Avg Demand:</b> 36 passengers/hr<br>             <b>Peak Demand:</b> 77 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_f1b06695192b19b1a627675595ba3cb3.setContent(html_327598584caf840fd8e300228584a086);
+                var html_be27c24243b9494198f2a1438f4b3f77 = $(`<div id="html_be27c24243b9494198f2a1438f4b3f77" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Yeshwantpur Circle</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S014<br>             <b>Avg Demand:</b> 36 passengers/hr<br>             <b>Peak Demand:</b> 77 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_02af50ee81c3aaf57fa917f6d183796c.setContent(html_be27c24243b9494198f2a1438f4b3f77);
             
         
 
-        marker_fc0e9cf60963d5fa5d12cbcd4d3bebdc.bindPopup(popup_f1b06695192b19b1a627675595ba3cb3)
+        marker_7fe9790f2520cf080c4793234352277b.bindPopup(popup_02af50ee81c3aaf57fa917f6d183796c)
         ;
 
         
     
     
-            marker_fc0e9cf60963d5fa5d12cbcd4d3bebdc.bindTooltip(
+            marker_7fe9790f2520cf080c4793234352277b.bindTooltip(
                 `<div>
                      Yeshwantpur Circle | 36 pass/hr
                  </div>`,
@@ -802,17 +802,17 @@
             );
         
     
-                marker_fc0e9cf60963d5fa5d12cbcd4d3bebdc.setIcon(icon_3aed60ec12f5d99ceae7379a72b84623);
+                marker_7fe9790f2520cf080c4793234352277b.setIcon(icon_810ccd7e73b177315a1314bb63b57738);
             
     
-            var marker_5c91f161fb1be6af594945c9d7ad2e18 = L.marker(
+            var marker_7a7886170fe0151810a45eb20e69740e = L.marker(
                 [13.0358, 77.597],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_d274dc9dd0f2924fcca3608465413a15 = L.AwesomeMarkers.icon(
+            var icon_8ebfc72a92e2bf87bf3caf861ea3071b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -823,24 +823,24 @@
             );
         
     
-        var popup_82c5cc02abfb3bb5acf2d4d805fe2484 = L.popup({
+        var popup_987fd5d860b02b38dafe613c4ad6a5af = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_ef825baffcc7b7d29c80955529151759 = $(`<div id="html_ef825baffcc7b7d29c80955529151759" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Hebbal Flyover</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S015<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 80 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_82c5cc02abfb3bb5acf2d4d805fe2484.setContent(html_ef825baffcc7b7d29c80955529151759);
+                var html_1768ed5de88ef9186b1da7e8c3d05722 = $(`<div id="html_1768ed5de88ef9186b1da7e8c3d05722" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Hebbal Flyover</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S015<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 80 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_987fd5d860b02b38dafe613c4ad6a5af.setContent(html_1768ed5de88ef9186b1da7e8c3d05722);
             
         
 
-        marker_5c91f161fb1be6af594945c9d7ad2e18.bindPopup(popup_82c5cc02abfb3bb5acf2d4d805fe2484)
+        marker_7a7886170fe0151810a45eb20e69740e.bindPopup(popup_987fd5d860b02b38dafe613c4ad6a5af)
         ;
 
         
     
     
-            marker_5c91f161fb1be6af594945c9d7ad2e18.bindTooltip(
+            marker_7a7886170fe0151810a45eb20e69740e.bindTooltip(
                 `<div>
                      Hebbal Flyover | 38 pass/hr
                  </div>`,
@@ -850,17 +850,17 @@
             );
         
     
-                marker_5c91f161fb1be6af594945c9d7ad2e18.setIcon(icon_d274dc9dd0f2924fcca3608465413a15);
+                marker_7a7886170fe0151810a45eb20e69740e.setIcon(icon_8ebfc72a92e2bf87bf3caf861ea3071b);
             
     
-            var marker_ec1433d19c92936994a4a9a95e468539 = L.marker(
+            var marker_c36a16fe075354339195a26ffe2da22d = L.marker(
                 [13.1004, 77.5963],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_e105ecfa89f5a5ae019ffccddc21e241 = L.AwesomeMarkers.icon(
+            var icon_48b78fdc34ff9dee3a0d16ea93e337a2 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -871,24 +871,24 @@
             );
         
     
-        var popup_8d45450d681c4d2d7d8080880d43c703 = L.popup({
+        var popup_aea5dc5642e465d0ce2001fa31aa6985 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_3c98675a43086b64cfd4913f9469bd44 = $(`<div id="html_3c98675a43086b64cfd4913f9469bd44" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Yelahanka</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S016<br>             <b>Avg Demand:</b> 30 passengers/hr<br>             <b>Peak Demand:</b> 64 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_8d45450d681c4d2d7d8080880d43c703.setContent(html_3c98675a43086b64cfd4913f9469bd44);
+                var html_1f2bf1b54203f63a1efa5a839dc7bed0 = $(`<div id="html_1f2bf1b54203f63a1efa5a839dc7bed0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Yelahanka</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S016<br>             <b>Avg Demand:</b> 30 passengers/hr<br>             <b>Peak Demand:</b> 64 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_aea5dc5642e465d0ce2001fa31aa6985.setContent(html_1f2bf1b54203f63a1efa5a839dc7bed0);
             
         
 
-        marker_ec1433d19c92936994a4a9a95e468539.bindPopup(popup_8d45450d681c4d2d7d8080880d43c703)
+        marker_c36a16fe075354339195a26ffe2da22d.bindPopup(popup_aea5dc5642e465d0ce2001fa31aa6985)
         ;
 
         
     
     
-            marker_ec1433d19c92936994a4a9a95e468539.bindTooltip(
+            marker_c36a16fe075354339195a26ffe2da22d.bindTooltip(
                 `<div>
                      Yelahanka | 30 pass/hr
                  </div>`,
@@ -898,17 +898,17 @@
             );
         
     
-                marker_ec1433d19c92936994a4a9a95e468539.setIcon(icon_e105ecfa89f5a5ae019ffccddc21e241);
+                marker_c36a16fe075354339195a26ffe2da22d.setIcon(icon_48b78fdc34ff9dee3a0d16ea93e337a2);
             
     
-            var marker_1fcdef03844be507d78c6b0efd785963 = L.marker(
+            var marker_49737c8901177cd69c3a224f91931ed3 = L.marker(
                 [12.906, 77.4822],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_2e0afa83a5c6b771b569627ef9f94f10 = L.AwesomeMarkers.icon(
+            var icon_07e04d04d70d762c4ae2285b4e4e8c2a = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -919,24 +919,24 @@
             );
         
     
-        var popup_a8f3d2c5163a8056fd73ec6810790e07 = L.popup({
+        var popup_ef16fb97bb2542af797c1d5f8422c8cd = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_0caa89e10c192450551d283dfc05f19d = $(`<div id="html_0caa89e10c192450551d283dfc05f19d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Kengeri</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S017<br>             <b>Avg Demand:</b> 48 passengers/hr<br>             <b>Peak Demand:</b> 102 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 1<br>             <br><b style="color:red">⚠️ GHOST HOTSPOT</b>         </div>         </div>`)[0];
-                popup_a8f3d2c5163a8056fd73ec6810790e07.setContent(html_0caa89e10c192450551d283dfc05f19d);
+                var html_13df1431590ba34f17910a591f74fce8 = $(`<div id="html_13df1431590ba34f17910a591f74fce8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Kengeri</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S017<br>             <b>Avg Demand:</b> 48 passengers/hr<br>             <b>Peak Demand:</b> 102 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 1<br>             <br><b style="color:red">⚠️ GHOST HOTSPOT</b>         </div>         </div>`)[0];
+                popup_ef16fb97bb2542af797c1d5f8422c8cd.setContent(html_13df1431590ba34f17910a591f74fce8);
             
         
 
-        marker_1fcdef03844be507d78c6b0efd785963.bindPopup(popup_a8f3d2c5163a8056fd73ec6810790e07)
+        marker_49737c8901177cd69c3a224f91931ed3.bindPopup(popup_ef16fb97bb2542af797c1d5f8422c8cd)
         ;
 
         
     
     
-            marker_1fcdef03844be507d78c6b0efd785963.bindTooltip(
+            marker_49737c8901177cd69c3a224f91931ed3.bindTooltip(
                 `<div>
                      Kengeri | 48 pass/hr
                  </div>`,
@@ -946,17 +946,17 @@
             );
         
     
-                marker_1fcdef03844be507d78c6b0efd785963.setIcon(icon_2e0afa83a5c6b771b569627ef9f94f10);
+                marker_49737c8901177cd69c3a224f91931ed3.setIcon(icon_07e04d04d70d762c4ae2285b4e4e8c2a);
             
     
-            var marker_9b0785b314c06722d664195c0e2de4c3 = L.marker(
+            var marker_bf525dfaef4a1d0b80081ddae66a32e1 = L.marker(
                 [12.9757, 77.6063],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_bf8f277856b39e02037a128b88d948a6 = L.AwesomeMarkers.icon(
+            var icon_723de5fb77d716522f263d846bdc0cd0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -967,24 +967,24 @@
             );
         
     
-        var popup_2eba157547b2f68ffc000f5b4ce198f7 = L.popup({
+        var popup_ecf7f9cd80b0193a014ef8ac6dfa8ffb = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_1ccc29c4333d8c088e835fd45673f928 = $(`<div id="html_1ccc29c4333d8c088e835fd45673f928" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>MG Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S018<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_2eba157547b2f68ffc000f5b4ce198f7.setContent(html_1ccc29c4333d8c088e835fd45673f928);
+                var html_7c42ead79712872342b2007404039d63 = $(`<div id="html_7c42ead79712872342b2007404039d63" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>MG Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S018<br>             <b>Avg Demand:</b> 43 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 3<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_ecf7f9cd80b0193a014ef8ac6dfa8ffb.setContent(html_7c42ead79712872342b2007404039d63);
             
         
 
-        marker_9b0785b314c06722d664195c0e2de4c3.bindPopup(popup_2eba157547b2f68ffc000f5b4ce198f7)
+        marker_bf525dfaef4a1d0b80081ddae66a32e1.bindPopup(popup_ecf7f9cd80b0193a014ef8ac6dfa8ffb)
         ;
 
         
     
     
-            marker_9b0785b314c06722d664195c0e2de4c3.bindTooltip(
+            marker_bf525dfaef4a1d0b80081ddae66a32e1.bindTooltip(
                 `<div>
                      MG Road | 43 pass/hr
                  </div>`,
@@ -994,17 +994,17 @@
             );
         
     
-                marker_9b0785b314c06722d664195c0e2de4c3.setIcon(icon_bf8f277856b39e02037a128b88d948a6);
+                marker_bf525dfaef4a1d0b80081ddae66a32e1.setIcon(icon_723de5fb77d716522f263d846bdc0cd0);
             
     
-            var marker_a7db55b6289ac31b8a396541a9893e32 = L.marker(
+            var marker_4722251a10af59dfa95e2b6463c7b8ec = L.marker(
                 [12.9259, 77.566],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_4aca9b2147cae55737d723f2c28260e1 = L.AwesomeMarkers.icon(
+            var icon_434a51876b0ed3ccdc1e89da40186c9e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1015,24 +1015,24 @@
             );
         
     
-        var popup_58b390f8ab60d2730f90ca63625af819 = L.popup({
+        var popup_76ed6d2fb54cae54b922d10fd988e029 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_884e519b56effb567d61a6b824438145 = $(`<div id="html_884e519b56effb567d61a6b824438145" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Banashankari</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S019<br>             <b>Avg Demand:</b> 41 passengers/hr<br>             <b>Peak Demand:</b> 86 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_58b390f8ab60d2730f90ca63625af819.setContent(html_884e519b56effb567d61a6b824438145);
+                var html_fa7fbd1f93c613ba70921a0f600c3b82 = $(`<div id="html_fa7fbd1f93c613ba70921a0f600c3b82" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Banashankari</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S019<br>             <b>Avg Demand:</b> 41 passengers/hr<br>             <b>Peak Demand:</b> 86 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_76ed6d2fb54cae54b922d10fd988e029.setContent(html_fa7fbd1f93c613ba70921a0f600c3b82);
             
         
 
-        marker_a7db55b6289ac31b8a396541a9893e32.bindPopup(popup_58b390f8ab60d2730f90ca63625af819)
+        marker_4722251a10af59dfa95e2b6463c7b8ec.bindPopup(popup_76ed6d2fb54cae54b922d10fd988e029)
         ;
 
         
     
     
-            marker_a7db55b6289ac31b8a396541a9893e32.bindTooltip(
+            marker_4722251a10af59dfa95e2b6463c7b8ec.bindTooltip(
                 `<div>
                      Banashankari | 41 pass/hr
                  </div>`,
@@ -1042,17 +1042,17 @@
             );
         
     
-                marker_a7db55b6289ac31b8a396541a9893e32.setIcon(icon_4aca9b2147cae55737d723f2c28260e1);
+                marker_4722251a10af59dfa95e2b6463c7b8ec.setIcon(icon_434a51876b0ed3ccdc1e89da40186c9e);
             
     
-            var marker_5a018c4c680c5b06f98f90d240b30422 = L.marker(
+            var marker_24fc6af14e6da9e1cfb481b72e2d9e09 = L.marker(
                 [13.0588, 77.5539],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_88617630cd509447749a21f1a1bfca92 = L.AwesomeMarkers.icon(
+            var icon_9e47a0641cabe57ba676822331fa6cfc = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1063,24 +1063,24 @@
             );
         
     
-        var popup_f1a2036856c854e8f70547f72a59d046 = L.popup({
+        var popup_77a14ea1970ae049883a43db98a1d34f = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_0cbd2a41b024271fc498f57b86a04f80 = $(`<div id="html_0cbd2a41b024271fc498f57b86a04f80" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Vidyaranyapura</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S020<br>             <b>Avg Demand:</b> 31 passengers/hr<br>             <b>Peak Demand:</b> 66 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_f1a2036856c854e8f70547f72a59d046.setContent(html_0cbd2a41b024271fc498f57b86a04f80);
+                var html_592a3c0215b0b1b30e1d2a6e2408557f = $(`<div id="html_592a3c0215b0b1b30e1d2a6e2408557f" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Vidyaranyapura</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S020<br>             <b>Avg Demand:</b> 31 passengers/hr<br>             <b>Peak Demand:</b> 66 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_77a14ea1970ae049883a43db98a1d34f.setContent(html_592a3c0215b0b1b30e1d2a6e2408557f);
             
         
 
-        marker_5a018c4c680c5b06f98f90d240b30422.bindPopup(popup_f1a2036856c854e8f70547f72a59d046)
+        marker_24fc6af14e6da9e1cfb481b72e2d9e09.bindPopup(popup_77a14ea1970ae049883a43db98a1d34f)
         ;
 
         
     
     
-            marker_5a018c4c680c5b06f98f90d240b30422.bindTooltip(
+            marker_24fc6af14e6da9e1cfb481b72e2d9e09.bindTooltip(
                 `<div>
                      Vidyaranyapura | 31 pass/hr
                  </div>`,
@@ -1090,17 +1090,17 @@
             );
         
     
-                marker_5a018c4c680c5b06f98f90d240b30422.setIcon(icon_88617630cd509447749a21f1a1bfca92);
+                marker_24fc6af14e6da9e1cfb481b72e2d9e09.setIcon(icon_9e47a0641cabe57ba676822331fa6cfc);
             
     
-            var marker_f2f6342a3d5aa39448359c1340abf82c = L.marker(
+            var marker_78184b7ae59335d5f25e5149fa7eb1b3 = L.marker(
                 [12.9607, 77.6395],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_78cacc78ccd745fc4ebf903bee639b6a = L.AwesomeMarkers.icon(
+            var icon_7d05ce16b92d4a7d3a64d6698badcc55 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -1111,24 +1111,24 @@
             );
         
     
-        var popup_c874201274296571d2e6570193401334 = L.popup({
+        var popup_783049251ea52e177edad16c815fe973 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_bcac23e9eddbb4d07e69c064497da0f7 = $(`<div id="html_bcac23e9eddbb4d07e69c064497da0f7" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Domlur</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S021<br>             <b>Avg Demand:</b> 37 passengers/hr<br>             <b>Peak Demand:</b> 78 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_c874201274296571d2e6570193401334.setContent(html_bcac23e9eddbb4d07e69c064497da0f7);
+                var html_1d3f1603580e769d6254ce1eaf26a252 = $(`<div id="html_1d3f1603580e769d6254ce1eaf26a252" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Domlur</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S021<br>             <b>Avg Demand:</b> 37 passengers/hr<br>             <b>Peak Demand:</b> 78 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_783049251ea52e177edad16c815fe973.setContent(html_1d3f1603580e769d6254ce1eaf26a252);
             
         
 
-        marker_f2f6342a3d5aa39448359c1340abf82c.bindPopup(popup_c874201274296571d2e6570193401334)
+        marker_78184b7ae59335d5f25e5149fa7eb1b3.bindPopup(popup_783049251ea52e177edad16c815fe973)
         ;
 
         
     
     
-            marker_f2f6342a3d5aa39448359c1340abf82c.bindTooltip(
+            marker_78184b7ae59335d5f25e5149fa7eb1b3.bindTooltip(
                 `<div>
                      Domlur | 37 pass/hr
                  </div>`,
@@ -1138,17 +1138,17 @@
             );
         
     
-                marker_f2f6342a3d5aa39448359c1340abf82c.setIcon(icon_78cacc78ccd745fc4ebf903bee639b6a);
+                marker_78184b7ae59335d5f25e5149fa7eb1b3.setIcon(icon_7d05ce16b92d4a7d3a64d6698badcc55);
             
     
-            var marker_cb1cd3569b98c9c0460764ab5898d21a = L.marker(
+            var marker_a8e7fbd9f71cb5c12001722feed780d7 = L.marker(
                 [13.045, 77.623],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_50fa67f62a86139609c950bf343219c3 = L.AwesomeMarkers.icon(
+            var icon_0d9cc92198395cce0777fd366206c0f1 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1159,24 +1159,24 @@
             );
         
     
-        var popup_f3f79244654563190d6fd7a30305957e = L.popup({
+        var popup_8e1663f71cf4c0600006b3ffebce3a7e = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_bf7f3950165d9a9acb9dc31fbb9769e9 = $(`<div id="html_bf7f3950165d9a9acb9dc31fbb9769e9" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Nagawara Junction</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S022<br>             <b>Avg Demand:</b> 35 passengers/hr<br>             <b>Peak Demand:</b> 74 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_f3f79244654563190d6fd7a30305957e.setContent(html_bf7f3950165d9a9acb9dc31fbb9769e9);
+                var html_eecf60aee07acc8ab0eaafaa689c8f76 = $(`<div id="html_eecf60aee07acc8ab0eaafaa689c8f76" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Nagawara Junction</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S022<br>             <b>Avg Demand:</b> 35 passengers/hr<br>             <b>Peak Demand:</b> 74 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_8e1663f71cf4c0600006b3ffebce3a7e.setContent(html_eecf60aee07acc8ab0eaafaa689c8f76);
             
         
 
-        marker_cb1cd3569b98c9c0460764ab5898d21a.bindPopup(popup_f3f79244654563190d6fd7a30305957e)
+        marker_a8e7fbd9f71cb5c12001722feed780d7.bindPopup(popup_8e1663f71cf4c0600006b3ffebce3a7e)
         ;
 
         
     
     
-            marker_cb1cd3569b98c9c0460764ab5898d21a.bindTooltip(
+            marker_a8e7fbd9f71cb5c12001722feed780d7.bindTooltip(
                 `<div>
                      Nagawara Junction | 35 pass/hr
                  </div>`,
@@ -1186,17 +1186,17 @@
             );
         
     
-                marker_cb1cd3569b98c9c0460764ab5898d21a.setIcon(icon_50fa67f62a86139609c950bf343219c3);
+                marker_a8e7fbd9f71cb5c12001722feed780d7.setIcon(icon_0d9cc92198395cce0777fd366206c0f1);
             
     
-            var marker_92fd529eb1c978cc97a5ace254f3a386 = L.marker(
+            var marker_55874a7603878a5e6f8f084eaf16f542 = L.marker(
                 [13.032, 77.523],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_7b3d55dd0015f055b63f2f213d246f4f = L.AwesomeMarkers.icon(
+            var icon_300473eb05c669479b1c057ec687b848 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -1207,24 +1207,24 @@
             );
         
     
-        var popup_14c720fcee6be2673554c2695eae2a9b = L.popup({
+        var popup_75b6815ea34a5c997806ff82246c07e0 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_a9e29dd381be8428abbb34a360f637c3 = $(`<div id="html_a9e29dd381be8428abbb34a360f637c3" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Tumkur Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S023<br>             <b>Avg Demand:</b> 27 passengers/hr<br>             <b>Peak Demand:</b> 57 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
-                popup_14c720fcee6be2673554c2695eae2a9b.setContent(html_a9e29dd381be8428abbb34a360f637c3);
+                var html_0a4155b1ed9cb95dc3147123c8f2a498 = $(`<div id="html_0a4155b1ed9cb95dc3147123c8f2a498" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Tumkur Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S023<br>             <b>Avg Demand:</b> 27 passengers/hr<br>             <b>Peak Demand:</b> 57 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 0<br>                      </div>         </div>`)[0];
+                popup_75b6815ea34a5c997806ff82246c07e0.setContent(html_0a4155b1ed9cb95dc3147123c8f2a498);
             
         
 
-        marker_92fd529eb1c978cc97a5ace254f3a386.bindPopup(popup_14c720fcee6be2673554c2695eae2a9b)
+        marker_55874a7603878a5e6f8f084eaf16f542.bindPopup(popup_75b6815ea34a5c997806ff82246c07e0)
         ;
 
         
     
     
-            marker_92fd529eb1c978cc97a5ace254f3a386.bindTooltip(
+            marker_55874a7603878a5e6f8f084eaf16f542.bindTooltip(
                 `<div>
                      Tumkur Road | 27 pass/hr
                  </div>`,
@@ -1234,17 +1234,17 @@
             );
         
     
-                marker_92fd529eb1c978cc97a5ace254f3a386.setIcon(icon_7b3d55dd0015f055b63f2f213d246f4f);
+                marker_55874a7603878a5e6f8f084eaf16f542.setIcon(icon_300473eb05c669479b1c057ec687b848);
             
     
-            var marker_553b12921baf9bb02e173bb44aa181bc = L.marker(
+            var marker_abd0add4996c03425b85e54844c251d2 = L.marker(
                 [13.1979, 77.7063],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_a47b9d774d365d59741dc4ba0e9dfd88 = L.AwesomeMarkers.icon(
+            var icon_23535e3a6d48bd45bc0fbe468613e2b8 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkred",
   "iconColor": "white",
@@ -1255,24 +1255,24 @@
             );
         
     
-        var popup_bebb92f993dd5a6d8b4d0523f447fb89 = L.popup({
+        var popup_bf23b1f841f9684fe882cf4ce247500c = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_e8c4257fec17f8e4872e27eea61f9e04 = $(`<div id="html_e8c4257fec17f8e4872e27eea61f9e04" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Airport Road (BIAL)</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S024<br>             <b>Avg Demand:</b> 27 passengers/hr<br>             <b>Peak Demand:</b> 58 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 3<br>                      </div>         </div>`)[0];
-                popup_bebb92f993dd5a6d8b4d0523f447fb89.setContent(html_e8c4257fec17f8e4872e27eea61f9e04);
+                var html_e9c75db6034702c107d3088d7e7da8e6 = $(`<div id="html_e9c75db6034702c107d3088d7e7da8e6" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Airport Road (BIAL)</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S024<br>             <b>Avg Demand:</b> 27 passengers/hr<br>             <b>Peak Demand:</b> 58 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 3<br>                      </div>         </div>`)[0];
+                popup_bf23b1f841f9684fe882cf4ce247500c.setContent(html_e9c75db6034702c107d3088d7e7da8e6);
             
         
 
-        marker_553b12921baf9bb02e173bb44aa181bc.bindPopup(popup_bebb92f993dd5a6d8b4d0523f447fb89)
+        marker_abd0add4996c03425b85e54844c251d2.bindPopup(popup_bf23b1f841f9684fe882cf4ce247500c)
         ;
 
         
     
     
-            marker_553b12921baf9bb02e173bb44aa181bc.bindTooltip(
+            marker_abd0add4996c03425b85e54844c251d2.bindTooltip(
                 `<div>
                      Airport Road (BIAL) | 27 pass/hr
                  </div>`,
@@ -1282,17 +1282,17 @@
             );
         
     
-                marker_553b12921baf9bb02e173bb44aa181bc.setIcon(icon_a47b9d774d365d59741dc4ba0e9dfd88);
+                marker_abd0add4996c03425b85e54844c251d2.setIcon(icon_23535e3a6d48bd45bc0fbe468613e2b8);
             
     
-            var marker_60ee186b000c331e759c6e9532baa375 = L.marker(
+            var marker_69dd15010ec351ea4c15f1d36d82164d = L.marker(
                 [12.711, 77.6956],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_524ab2ad926adf0ea8c56072022cacd7 = L.AwesomeMarkers.icon(
+            var icon_d88d55f4b61dcdf3edc924744b2034c0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -1303,24 +1303,24 @@
             );
         
     
-        var popup_a57b9c049c541941ecba0cdff950b61e = L.popup({
+        var popup_7848f3141a7286da659ce2d562fcbf9c = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_e0de58fdcefcb7872e857c8e1f17e432 = $(`<div id="html_e0de58fdcefcb7872e857c8e1f17e432" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Anekal</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S025<br>             <b>Avg Demand:</b> 31 passengers/hr<br>             <b>Peak Demand:</b> 66 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 4<br>                      </div>         </div>`)[0];
-                popup_a57b9c049c541941ecba0cdff950b61e.setContent(html_e0de58fdcefcb7872e857c8e1f17e432);
+                var html_55cdb2a87621649b67ebbd887567f033 = $(`<div id="html_55cdb2a87621649b67ebbd887567f033" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Anekal</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S025<br>             <b>Avg Demand:</b> 31 passengers/hr<br>             <b>Peak Demand:</b> 66 passengers/hr<br>             <b>Routes Served:</b> 1<br>             <b>Cluster:</b> 4<br>                      </div>         </div>`)[0];
+                popup_7848f3141a7286da659ce2d562fcbf9c.setContent(html_55cdb2a87621649b67ebbd887567f033);
             
         
 
-        marker_60ee186b000c331e759c6e9532baa375.bindPopup(popup_a57b9c049c541941ecba0cdff950b61e)
+        marker_69dd15010ec351ea4c15f1d36d82164d.bindPopup(popup_7848f3141a7286da659ce2d562fcbf9c)
         ;
 
         
     
     
-            marker_60ee186b000c331e759c6e9532baa375.bindTooltip(
+            marker_69dd15010ec351ea4c15f1d36d82164d.bindTooltip(
                 `<div>
                      Anekal | 31 pass/hr
                  </div>`,
@@ -1330,17 +1330,17 @@
             );
         
     
-                marker_60ee186b000c331e759c6e9532baa375.setIcon(icon_524ab2ad926adf0ea8c56072022cacd7);
+                marker_69dd15010ec351ea4c15f1d36d82164d.setIcon(icon_d88d55f4b61dcdf3edc924744b2034c0);
             
     
-            var marker_627e049aee90c8ae0e0730feccd6f4f6 = L.marker(
+            var marker_594c5d4a217475171a9884a260824fca = L.marker(
                 [12.9102, 77.6877],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_4421a5481e4b1df2ea784b07b163411b = L.AwesomeMarkers.icon(
+            var icon_e8be4967f1b6a40e0150da21d2b32e20 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -1351,24 +1351,24 @@
             );
         
     
-        var popup_5d0a79104f1b0473bc7cfbeb46df7c27 = L.popup({
+        var popup_854633f9ffe6587827bd7e9ac60546e7 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_f0862ac70019e9fc83298c77040e14bb = $(`<div id="html_f0862ac70019e9fc83298c77040e14bb" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Sarjapur Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S026<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 79 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
-                popup_5d0a79104f1b0473bc7cfbeb46df7c27.setContent(html_f0862ac70019e9fc83298c77040e14bb);
+                var html_f6e3b2af68dc7f53ba8470f4ed383456 = $(`<div id="html_f6e3b2af68dc7f53ba8470f4ed383456" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Sarjapur Road</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S026<br>             <b>Avg Demand:</b> 38 passengers/hr<br>             <b>Peak Demand:</b> 79 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 2<br>                      </div>         </div>`)[0];
+                popup_854633f9ffe6587827bd7e9ac60546e7.setContent(html_f6e3b2af68dc7f53ba8470f4ed383456);
             
         
 
-        marker_627e049aee90c8ae0e0730feccd6f4f6.bindPopup(popup_5d0a79104f1b0473bc7cfbeb46df7c27)
+        marker_594c5d4a217475171a9884a260824fca.bindPopup(popup_854633f9ffe6587827bd7e9ac60546e7)
         ;
 
         
     
     
-            marker_627e049aee90c8ae0e0730feccd6f4f6.bindTooltip(
+            marker_594c5d4a217475171a9884a260824fca.bindTooltip(
                 `<div>
                      Sarjapur Road | 38 pass/hr
                  </div>`,
@@ -1378,17 +1378,17 @@
             );
         
     
-                marker_627e049aee90c8ae0e0730feccd6f4f6.setIcon(icon_4421a5481e4b1df2ea784b07b163411b);
+                marker_594c5d4a217475171a9884a260824fca.setIcon(icon_e8be4967f1b6a40e0150da21d2b32e20);
             
     
-            var marker_96cfd5ec1bf58978205b7c75f02dd9be = L.marker(
+            var marker_0613511d2e341686b629196dce535449 = L.marker(
                 [12.9615, 77.5757],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_912a439cdfdaad4c14ffac9bedebfe58 = L.AwesomeMarkers.icon(
+            var icon_7da81f77eff4b65c37e6238175002e3f = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1399,24 +1399,24 @@
             );
         
     
-        var popup_f7ffce66e346c8dc90fdbdeb3a1ca31f = L.popup({
+        var popup_e2360ffc9e834c627d66b6a996d47f23 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_14bca8f7eda5b48789f7113d30fd406c = $(`<div id="html_14bca8f7eda5b48789f7113d30fd406c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>KR Market</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S027<br>             <b>Avg Demand:</b> 49 passengers/hr<br>             <b>Peak Demand:</b> 104 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_f7ffce66e346c8dc90fdbdeb3a1ca31f.setContent(html_14bca8f7eda5b48789f7113d30fd406c);
+                var html_ac99ed6553d0d7448c446da2b77ed659 = $(`<div id="html_ac99ed6553d0d7448c446da2b77ed659" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>KR Market</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S027<br>             <b>Avg Demand:</b> 49 passengers/hr<br>             <b>Peak Demand:</b> 104 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_e2360ffc9e834c627d66b6a996d47f23.setContent(html_ac99ed6553d0d7448c446da2b77ed659);
             
         
 
-        marker_96cfd5ec1bf58978205b7c75f02dd9be.bindPopup(popup_f7ffce66e346c8dc90fdbdeb3a1ca31f)
+        marker_0613511d2e341686b629196dce535449.bindPopup(popup_e2360ffc9e834c627d66b6a996d47f23)
         ;
 
         
     
     
-            marker_96cfd5ec1bf58978205b7c75f02dd9be.bindTooltip(
+            marker_0613511d2e341686b629196dce535449.bindTooltip(
                 `<div>
                      KR Market | 49 pass/hr
                  </div>`,
@@ -1426,17 +1426,17 @@
             );
         
     
-                marker_96cfd5ec1bf58978205b7c75f02dd9be.setIcon(icon_912a439cdfdaad4c14ffac9bedebfe58);
+                marker_0613511d2e341686b629196dce535449.setIcon(icon_7da81f77eff4b65c37e6238175002e3f);
             
     
-            var marker_2f4addce6f7595cf4cef1d8a92563c56 = L.marker(
+            var marker_ca81c482f56cc7c501547d31121ebdd9 = L.marker(
                 [12.95, 77.583],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_147f86d12bd3dee46876d2a2fdce7d4f = L.AwesomeMarkers.icon(
+            var icon_b5859a8a4ba89f89527814522acb5eb9 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1447,24 +1447,24 @@
             );
         
     
-        var popup_098d568ae6c9638b18ee6eecabcaa443 = L.popup({
+        var popup_2a33de750770428e2a5b1550aedeef06 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_032d5578ea71e3b2e08136cc717445b3 = $(`<div id="html_032d5578ea71e3b2e08136cc717445b3" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Lalbagh Gate</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S028<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_098d568ae6c9638b18ee6eecabcaa443.setContent(html_032d5578ea71e3b2e08136cc717445b3);
+                var html_20b6fdb126bac5b2b6ac5524ddc37b2b = $(`<div id="html_20b6fdb126bac5b2b6ac5524ddc37b2b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Lalbagh Gate</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S028<br>             <b>Avg Demand:</b> 44 passengers/hr<br>             <b>Peak Demand:</b> 92 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_2a33de750770428e2a5b1550aedeef06.setContent(html_20b6fdb126bac5b2b6ac5524ddc37b2b);
             
         
 
-        marker_2f4addce6f7595cf4cef1d8a92563c56.bindPopup(popup_098d568ae6c9638b18ee6eecabcaa443)
+        marker_ca81c482f56cc7c501547d31121ebdd9.bindPopup(popup_2a33de750770428e2a5b1550aedeef06)
         ;
 
         
     
     
-            marker_2f4addce6f7595cf4cef1d8a92563c56.bindTooltip(
+            marker_ca81c482f56cc7c501547d31121ebdd9.bindTooltip(
                 `<div>
                      Lalbagh Gate | 44 pass/hr
                  </div>`,
@@ -1474,17 +1474,17 @@
             );
         
     
-                marker_2f4addce6f7595cf4cef1d8a92563c56.setIcon(icon_147f86d12bd3dee46876d2a2fdce7d4f);
+                marker_ca81c482f56cc7c501547d31121ebdd9.setIcon(icon_b5859a8a4ba89f89527814522acb5eb9);
             
     
-            var marker_442fdfb2bdf4c84022c4c35ac90a6afc = L.marker(
+            var marker_a919564c4af569e0c766708a20e41034 = L.marker(
                 [12.9539, 77.5978],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_f733cf77b05454600a13142484872b13 = L.AwesomeMarkers.icon(
+            var icon_f7118293c1bb8d03868f2634f81a5944 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1495,24 +1495,24 @@
             );
         
     
-        var popup_98cdaa63227e6f5babeddcf990eaa7d1 = L.popup({
+        var popup_808a8182cbfc0bac54ee214418b85170 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_243cd4ff77d2519958bf8fb02b0cedcc = $(`<div id="html_243cd4ff77d2519958bf8fb02b0cedcc" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Shanti Nagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S029<br>             <b>Avg Demand:</b> 47 passengers/hr<br>             <b>Peak Demand:</b> 101 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_98cdaa63227e6f5babeddcf990eaa7d1.setContent(html_243cd4ff77d2519958bf8fb02b0cedcc);
+                var html_06584d6f373192178d42ecc30635856d = $(`<div id="html_06584d6f373192178d42ecc30635856d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Shanti Nagar</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S029<br>             <b>Avg Demand:</b> 47 passengers/hr<br>             <b>Peak Demand:</b> 101 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_808a8182cbfc0bac54ee214418b85170.setContent(html_06584d6f373192178d42ecc30635856d);
             
         
 
-        marker_442fdfb2bdf4c84022c4c35ac90a6afc.bindPopup(popup_98cdaa63227e6f5babeddcf990eaa7d1)
+        marker_a919564c4af569e0c766708a20e41034.bindPopup(popup_808a8182cbfc0bac54ee214418b85170)
         ;
 
         
     
     
-            marker_442fdfb2bdf4c84022c4c35ac90a6afc.bindTooltip(
+            marker_a919564c4af569e0c766708a20e41034.bindTooltip(
                 `<div>
                      Shanti Nagar | 47 pass/hr
                  </div>`,
@@ -1522,17 +1522,17 @@
             );
         
     
-                marker_442fdfb2bdf4c84022c4c35ac90a6afc.setIcon(icon_f733cf77b05454600a13142484872b13);
+                marker_a919564c4af569e0c766708a20e41034.setIcon(icon_f7118293c1bb8d03868f2634f81a5944);
             
     
-            var marker_4e7a976b9d91fe413c85d59925470f3b = L.marker(
+            var marker_f767950a3adb32e64dea49cc677b3f3b = L.marker(
                 [12.9627, 77.603],
                 {
 }
-            ).addTo(map_be1aa849cf14ac4cd76248f922a591d9);
+            ).addTo(map_94909adfa6ebe1c7269e0c989855ad86);
         
     
-            var icon_97850035c5cb1ce58d7ea69c7c8906c6 = L.AwesomeMarkers.icon(
+            var icon_c142ea38048c2a20d368f23742992794 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1543,24 +1543,24 @@
             );
         
     
-        var popup_8077880550910278d9025c311dd0b668 = L.popup({
+        var popup_e5ab011f0b4e01e50edcd2f1d9675cda = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_9e73a3c9c25e9f7b9c685c6349b54d0c = $(`<div id="html_9e73a3c9c25e9f7b9c685c6349b54d0c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px'>             <b style='color:#333'>Richmond Circle</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S030<br>             <b>Avg Demand:</b> 46 passengers/hr<br>             <b>Peak Demand:</b> 99 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
-                popup_8077880550910278d9025c311dd0b668.setContent(html_9e73a3c9c25e9f7b9c685c6349b54d0c);
+                var html_b7252d41724a2da16d81da0b9c177d6c = $(`<div id="html_b7252d41724a2da16d81da0b9c177d6c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:sans-serif; font-size:13px; min-width:200px; color:#1f2937;'>             <b style='color:#111827'>Richmond Circle</b><br>             <hr style='margin:4px 0'>             <b>Stop ID:</b> S030<br>             <b>Avg Demand:</b> 46 passengers/hr<br>             <b>Peak Demand:</b> 99 passengers/hr<br>             <b>Routes Served:</b> 2<br>             <b>Cluster:</b> 1<br>                      </div>         </div>`)[0];
+                popup_e5ab011f0b4e01e50edcd2f1d9675cda.setContent(html_b7252d41724a2da16d81da0b9c177d6c);
             
         
 
-        marker_4e7a976b9d91fe413c85d59925470f3b.bindPopup(popup_8077880550910278d9025c311dd0b668)
+        marker_f767950a3adb32e64dea49cc677b3f3b.bindPopup(popup_e5ab011f0b4e01e50edcd2f1d9675cda)
         ;
 
         
     
     
-            marker_4e7a976b9d91fe413c85d59925470f3b.bindTooltip(
+            marker_f767950a3adb32e64dea49cc677b3f3b.bindTooltip(
                 `<div>
                      Richmond Circle | 46 pass/hr
                  </div>`,
@@ -1570,7 +1570,7 @@
             );
         
     
-                marker_4e7a976b9d91fe413c85d59925470f3b.setIcon(icon_97850035c5cb1ce58d7ea69c7c8906c6);
+                marker_f767950a3adb32e64dea49cc677b3f3b.setIcon(icon_c142ea38048c2a20d368f23742992794);
             
 </script>
 </html>
